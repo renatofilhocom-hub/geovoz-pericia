@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="#F1F5F9" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="GEOVOZ / CAMPO" android:textColor="#B45309" android:textStyle="bold" android:textSize="12sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="GeoVoz Perícia" android:textColor="#142C48" android:textStyle="bold" android:textSize="28sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Registro georreferenciado e notas de voz" android:textColor="#475569" android:layout_marginBottom="20dp" />
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFFFFF" android:padding="16dp" android:text="Nenhuma coordenada capturada." android:textColor="#142C48" android:textIsSelectable="true" />
+        <EditText android:id="@+id/caseName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Identificação do trabalho / processo" android:inputType="textCapSentences" android:maxLength="160" />
+        <EditText android:id="@+id/pointName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nome do ponto" android:inputType="textCapSentences" android:maxLength="160" />
+        <EditText android:id="@+id/note" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Observação de campo" android:inputType="textMultiLine|textCapSentences" android:minLines="2" android:gravity="top" android:maxLength="4000" />
+        <Button android:id="@+id/capture" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Capturar coordenada" android:backgroundTint="#142C48" android:textColor="#FFFFFF" />
+        <Button android:id="@+id/record" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gravar nota de áudio" />
+        <Button android:id="@+id/playDraft" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ouvir nota de áudio" android:enabled="false" />
+        <Button android:id="@+id/save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Salvar ponto" android:backgroundTint="#B45309" android:textColor="#FFFFFF" />
+        <TextView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:textStyle="bold" android:textColor="#142C48" android:textSize="18sp" />
+        <Button android:id="@+id/exportKml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Exportar KML" />
+        <Button android:id="@+id/exportCsv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Exportar CSV" />
+        <Button android:id="@+id/exportZip" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Exportar pacote ZIP com áudios" />
+        <LinearLayout android:id="@+id/history" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>
